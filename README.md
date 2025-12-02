@@ -1,2 +1,2 @@
 # TP Java Microservice
-Projet de test pour apprendre Git et GitHub
+c est difficile mais c'est possible !
